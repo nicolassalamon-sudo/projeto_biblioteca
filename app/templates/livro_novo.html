@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>Cadastrar Novo Livro</h3>
+<form method="POST">
+    {{ form.csrf_token }}
+    {{ form.titulo.label }} {{ form.titulo(class="form-control mb-2") }}
+    {{ form.autor.label }} {{ form.autor(class="form-control mb-2") }}
+    {{ form.editora.label }} {{ form.editora(class="form-control mb-2") }}
+    {{ form.anoPublicacao.label }} {{ form.anoPublicacao(class="form-control mb-2") }}
+    {{ form.genero.label }} {{ form.genero(class="form-control mb-2") }}
+    {{ form.quantidade_disponivel.label }} {{ form.quantidade_disponivel(class="form-control mb-3") }}
+    {{ form.btnSubmit(class="btn btn-primary") }}
+</form>
+{% endblock %}
